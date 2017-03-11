@@ -1,1 +1,1 @@
-Welcome to the now wiki!
+See [this page](https://zeit.co/docs) for the documentation.
