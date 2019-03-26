@@ -23,9 +23,9 @@ If you are about to do a release on the **stable channel**, make sure to use `gi
 
 As the next step, you need to run [release](https://github.com/zeit/release). It is used to automatically create a release commit, tag and [GitHub Release](https://help.github.com/articles/creating-releases/) for you. When run, it will only ask you to categorize the chances – that is it.
 
-- **Stable release:** Run `release <major|minor|patch> --strict` (depending on the version bump you're planning to do) on the `master` branch.
+- **Stable release:** Run `release <major|minor|patch>` (depending on the version bump you're planning to do) on the `master` branch.
 
-- **Canary release:** Run `release pre --strict` on the `canary` branch.
+- **Canary release:** Run `release pre` on the `canary` branch.
 
 ### 5. Publishing the Release
 
