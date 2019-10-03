@@ -24,18 +24,27 @@ Performing a stable release requires a few steps.
 
 ### Cherry-pick Commits
 
-Before you can release the **stable channel**, make sure to use `git cherry-pick` (not `git merge`, because that will include the release commits) to move over commits from the [canary](https://github.com/zeit/now/tree/canary) to the [master](https://github.com/zeit/now/tree/master) branch, ideally in the same order chronologically. Do not cherry pick commits with the message "Publish".
+Before you can release the **stable channel**, you'll need to select which commits should be released.
 
-You can perform a diff between canary and master branches with the following:
+First, generate a diff between canary and master branches with the following script:
 
 ```sh
 yarn diff
 ```
 
+While viewing the diff, cherry pick each [canary](https://github.com/zeit/now/commits/canary) commit hash (from oldest to newest) to the [master](https://github.com/zeit/now/commits/master) branch. Do not cherry pick commits that begin with the message "Publish" (the script above should have filtered those out).
+
+```sh
+git checkout master
+git cherry-pick <CANARY_HASH_20190105>
+git cherry-pick <CANARY_HASH_20190106>
+# ... etc ...
+```
+
 Verify that the only changes between master and canary are the package.json version field.
 
 ```sh
-git diff origin/canary
+git diff canary
 ```
 
 ### Generate Release Notes
@@ -46,15 +55,21 @@ After all the commits are on the master branch, run the following script to gene
 yarn changelog
 ```
 
+Save changelog output for the last step below.
+
 ### Publish the Release
 
-Ship it with the following:
+Ship it with the following script:
  
 ```sh
 yarn publish-stable
 ```
 
-This will commit to the master branch and GitHub Actions will publish the release to npm and create git tags.
+You will be asked to select a semantic version (major/minor/patch) for each package that has changed since the previous release.
+
+After selecting the versions, a Publish commit will be seen on the master branch as well as tags.
+
+Then GitHub Actions will build and publish the release to npm.
 
 ### GitHub Release
 
