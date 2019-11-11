@@ -4,8 +4,8 @@ If you have write access to this repository, this is how you can create a new re
 
 In order to create a new release, run one of the following commands:
 
-- `yarn publish-canary`: Creates a canary release. When committing a new feature, make sure it's available under a feature flag, otherwise it will cause problems when `canary` is merged into `master`.
-- `yarn publish-stable`: Creates a stable release. Make sure you are only releasing things that are either well tested or available behind a feature flag.
+- `yarn publish-canary`: Creates a canary release, `now@canary`. When committing a new feature, make sure it's available under a feature flag so that it won't block stable releases.
+- `yarn publish-stable`: Creates a stable release, `now@latest`. Make sure you are only releasing things that are either well tested or available behind a feature flag.
 
 ## Generate Release Notes
 
