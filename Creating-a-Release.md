@@ -7,6 +7,14 @@ In order to create a new release, run one of the following commands:
 - `yarn publish-canary`: Creates a canary release, `now@canary`. When committing a new feature, make sure it's available under a feature flag so that it won't block stable releases.
 - `yarn publish-stable`: Creates a stable release, `now@latest`. Make sure you are only releasing things that are either well tested or available behind a feature flag.
 
+## Skipping Changes
+
+If you don't want to release certain packages, that's not a problem. Just skip them:
+
+```sh
+yarn publish-stable --ignore-changes="**/test/**"
+```
+
 ## Generate Release Notes
 
 After all the commits are on the master branch, run the following script to generate a change log.
