@@ -1,5 +1,16 @@
 If you have write access to this repository, this is how you can create a new release:
 
+
+## Generate Release Notes
+
+First, run the following script to generate a change log.
+
+```sh
+yarn changelog
+```
+
+Save changelog output for the last step below.
+
 ## Create the Release
 
 In order to create a new release, run one of the following commands:
@@ -14,16 +25,6 @@ If you don't want to release certain packages, that's not a problem. Just skip t
 ```sh
 yarn publish-stable --ignore-changes="**/test/**"
 ```
-
-## Generate Release Notes
-
-After all the commits are on the master branch, run the following script to generate a change log.
-
-```sh
-yarn changelog
-```
-
-Save changelog output for the last step below.
 
 ### GitHub Release
 
