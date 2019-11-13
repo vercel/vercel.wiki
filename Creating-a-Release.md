@@ -26,6 +26,14 @@ If you don't want to release certain packages, that's not a problem. Just skip t
 yarn publish-stable --ignore-changes="**/test/**"
 ```
 
-### GitHub Release
+## Forcing Changes
+
+Sometimes you'll see "No changed packages to version". You can force all packages to be published with the [--force-publish](https://github.com/lerna/lerna/blob/master/commands/version/README.md#--force-publish) flag.
+
+```sh
+yarn publish-stable --force-publish
+```
+
+## Create GitHub Release
 
 Visit the [GitHub Tags](https://github.com/zeit/now/tags) page and find the tag that was just created. It should begin with `now@`. Click the three dots on the right side of the tag and select "Create Release". Leave the title blank and then copy/paste the release notes from the previous step. Then click "Publish Release".
