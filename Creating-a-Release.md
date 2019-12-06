@@ -56,11 +56,3 @@ yarn publish-stable --force-publish
 ## Create GitHub Release
 
 Visit the [GitHub Tags](https://github.com/zeit/now/tags) page and find the tag that was just created. It should begin with `now@`. Click the three dots on the right side of the tag and select "Create Release". Leave the title blank and then copy/paste the release notes from the previous step. Then click "Publish Release".
-
-## Finally
-
-After shipping a stable release, the versions get bumped as expected. Some tests rely on the canary versions so its best to ship canary shortly after shipping stable.
-
-```
-yarn publish-canary --force-publish
-```
