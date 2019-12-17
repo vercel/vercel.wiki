@@ -25,33 +25,23 @@ First, run the following script to generate a change log.
 yarn changelog
 ```
 
-Save changelog output for the last step below.
+Save the Change Log output for the last step below.
 
 ## Create the Release
 
 Make sure you are only releasing things that are either well tested or available behind a feature flag.
 
-Typically, you only need to run the following:
+After generating the Change Log, you should see a command at the bottom to publish all modified packages.
 
-```sh
-yarn publish-stable
-```
+### Selective Publishing
 
-### Skipping Changes
+This is not recommended and should only be used for emergency fixes. Proceed with caution.
 
-If you don't want to release certain packages, that's not a problem. Just skip them:
+You can publish a specific package with the flag `--force-publish=@now/next`. Alternatively, you can skip packages or files that may have changed with the flag `--ignore-changes="**/test/**"`.
 
-```sh
-yarn publish-stable --ignore-changes="**/test/**"
-```
+However, this will make the next stable release confusing because it tracks changes between stable releases. So please avoid doing this unless you let the team know.
 
-### Forcing Changes
-
-Sometimes you'll see "No changed packages to version". You can force all packages to be published with the [--force-publish](https://github.com/lerna/lerna/blob/master/commands/version/README.md#--force-publish) flag.
-
-```sh
-yarn publish-stable --force-publish
-```
+You can force all packages to be published with the [--force-publish](https://github.com/lerna/lerna/blob/master/commands/version/README.md#--force-publish) flag by itself.
 
 ## Create GitHub Release
 
