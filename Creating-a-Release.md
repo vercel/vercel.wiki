@@ -17,7 +17,7 @@ This will create a canary release that can be installed with `npm i -g now@canar
 
 Remember that both Stable and Canary are released from the master branch.
 
-## Generate Release Notes
+## 1. Generate Release Notes
 
 First, run the following script to generate a change log.
 
@@ -27,7 +27,7 @@ yarn changelog
 
 Save the Change Log output for the last step below.
 
-## Create the Release
+## 2. Create the Release
 
 Make sure you are only releasing things that are either well tested or available behind a feature flag.
 
@@ -43,6 +43,6 @@ However, this will make the next stable release confusing because it tracks chan
 
 You can force all packages to be published with the [--force-publish](https://github.com/lerna/lerna/blob/master/commands/version/README.md#--force-publish) flag by itself.
 
-## Create GitHub Release
+## 3. Create GitHub Release
 
 Visit the [GitHub Tags](https://github.com/zeit/now/tags) page and find the tag that was just created. It should begin with `now@`. Click the three dots on the right side of the tag and select "Create Release". Leave the title blank and then copy/paste the release notes from the previous step. Then click "Publish Release".
