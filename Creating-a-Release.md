@@ -11,7 +11,7 @@ When committing a new feature, make sure it's available under a feature flag so 
 yarn publish-canary
 ```
 
-This will create a canary release that can be installed with `npm i -g now@canary`.
+This will create a canary release that can be installed with `npm i -g vercel@canary`.
 
 # Stable Channel
 
@@ -37,7 +37,7 @@ After generating the Change Log, you should see a command at the bottom to publi
 
 This is not recommended and should only be used for emergency fixes. Proceed with caution.
 
-You can publish a specific package with the flag `--force-publish=@now/next`. Alternatively, you can skip packages or files that may have changed with the flag `--ignore-changes="**/test/**"`.
+You can publish a specific package with the flag `--force-publish=@vercel/next`. Alternatively, you can skip packages or files that may have changed with the flag `--ignore-changes="**/test/**"`.
 
 However, this will make the next stable release confusing because it tracks changes between stable releases. So please avoid doing this unless you let the team know.
 
@@ -45,4 +45,4 @@ You can force all packages to be published with the [--force-publish](https://gi
 
 ## 3. Create GitHub Release
 
-Visit the [GitHub Tags](https://github.com/zeit/now/tags) page and find the tag that was just created. It should begin with `now@`. Click the three dots on the right side of the tag and select "Create Release". Leave the title blank and then copy/paste the release notes from the previous step. Then click "Publish Release".
+Visit the [GitHub Tags](https://github.com/zeit/now/tags) page and find the tag that was just created. It should begin with `vercel@`. Click the three dots on the right side of the tag and select "Create Release". Leave the title blank and then copy/paste the release notes from the previous step. Then click "Publish Release".
