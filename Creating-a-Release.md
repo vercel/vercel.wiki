@@ -43,6 +43,21 @@ However, this will make the next stable release confusing because it tracks chan
 
 You can force all packages to be published with the [--force-publish](https://github.com/lerna/lerna/blob/master/commands/version/README.md#--force-publish) flag by itself.
 
+### Manual Publishing
+
+This is not recommended and should only be used for emergency fixes. Proceed with caution.
+
+Take a look at [d3148df](https://github.com/vercel/vercel/commit/d3148dffaae7db80ef23e48ebb95ac7fac70dc58) and note the commit comment shows only one package but two packages were modified.
+
+```sh
+git add .                      # should only be two package.json files changed
+git commit                     # use the normal commit message for the package to publish
+git tag @vercel/next@2.6.8     # use the version from package.json
+git push origin master --tags  # push both master commit and the new tag
+```
+
+The GitHub Action will recognize the tag and publish the package to npm.
+
 ## 3. Create GitHub Release
 
 Visit the [GitHub Tags](https://github.com/zeit/now/tags) page and find the tag that was just created. It should begin with `vercel@`. Click the three dots on the right side of the tag and select "Create Release". Leave the title blank and then copy/paste the release notes from the previous step. Then click "Publish Release".
