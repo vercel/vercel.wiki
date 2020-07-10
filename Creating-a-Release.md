@@ -49,6 +49,8 @@ This is not recommended and should only be used for emergency fixes. Proceed wit
 
 Take a look at [d3148df](https://github.com/vercel/vercel/commit/d3148dffaae7db80ef23e48ebb95ac7fac70dc58) and note the commit comment shows only one package but two packages were modified.
 
+The idea is that the CLI package should be bumped but we don't want to release it, so we instead manually do the following:
+
 ```sh
 git add .                      # should only be two package.json files changed
 git commit                     # use the normal commit message for the package to publish
