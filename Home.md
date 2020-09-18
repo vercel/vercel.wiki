@@ -1,1 +1,1 @@
-See [this page](https://zeit.co/docs) for the documentation.
+Visit [vercel.com/docs](http://vercel.com/docs) to view the documentation.
