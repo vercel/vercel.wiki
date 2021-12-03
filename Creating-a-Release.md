@@ -15,7 +15,7 @@ This will create a canary release that can be installed with `npm i -g vercel@ca
 
 # Stable Channel
 
-Remember that both Stable and Canary are released from the master branch.
+Remember that both Stable and Canary are released from the `main` branch.
 
 ## 1. Generate Release Notes
 
@@ -55,7 +55,7 @@ The idea is that the CLI package should be bumped but we don't want to release i
 git add .                      # should only be two package.json files changed
 git commit                     # use the normal commit message for the package to publish
 git tag @vercel/next@2.6.8     # use the version from package.json
-git push origin master --tags  # push both master commit and the new tag
+git push origin main --tags    # push both main commit and the new tag
 ```
 
 The GitHub Action will recognize the tag and publish the package to npm.
