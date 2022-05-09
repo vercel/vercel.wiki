@@ -13,6 +13,18 @@ yarn publish-canary
 
 This will create a canary release that can be installed with `npm i -g vercel@canary`.
 
+> :star: If you need to manually update the version (for example, a major version update) then please create a separate PR with the package.json file changes.
+
+For example, let's say we want to manually update the major version for `@vercel/build-utils` to 10.0.0 and publish a canary version of that.
+
+1. update the `version` field in `packages/build-utils/package.json`
+2. find and update all references to the new version of `@vercel/build-utils` in each package
+3. push changes and create a PR
+4. once PR is merged, pull down the latest code from `main`
+5. open up a shell and execute `yarn publish-canary`
+
+The new version should publish to NPM successfully
+
 # Stable Channel
 
 Remember that both Stable and Canary are released from the `main` branch.
