@@ -1,3 +1,8 @@
+# WIP: This page is out of date. We're working on an updated versions. Ask the team in Slack if you have questions.
+
+---
+
+
 If you have write access to this repository, this is how you can create a new release:
 
 - [Canary Channel](#canary-channel)
