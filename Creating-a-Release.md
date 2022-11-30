@@ -6,6 +6,8 @@ Get the latest code from `main` locally. Then run:
 yarn changelog
 ```
 
+> Note: You may need to run `git fetch --all` to pull the latest branches/tags before running `yarn changelog`
+
 This will print out the changelog for the release notes as well as a `lerna` command to run that will publish the appropriate packages. It will look something like:
 
 ```
