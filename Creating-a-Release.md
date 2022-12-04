@@ -34,6 +34,9 @@ Find the tag created for the latest `vercel` version (usually the one at the top
 
 Paste the changelog output (except for the `lerna` command`) from the `yarn changelog` command previously exceuted into the release notes. Review the notes for anything that looks strange. If it's all good, and you waited for the Github Action to publish to `npm`, click "Publish release".
 
+# Manually test
+
+Install the package from `npm` and do a deploy as a sanity check to ensure that the package looks good.
 
 # Announcement
 
