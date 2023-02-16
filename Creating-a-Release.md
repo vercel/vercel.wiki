@@ -3,7 +3,7 @@
 Get the latest code from `main` locally. Then run:
 
 ```
-yarn changelog
+pnpm changelog
 ```
 
 > Note: You may need to run `git fetch --all` to pull the latest branches/tags before running `yarn changelog`
