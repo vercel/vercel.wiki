@@ -4,7 +4,7 @@
 
 As PRs are merged into `main`, a pull request is created/updated by Changesets that includes all unpublished changes. It has the title "Version Packages".
 
-When you want to publish a new release, merge this pull request. A Github Action will be triggered to publish the release. Once that action is complete, the release is ready.
+When you want to publish a new release, merge this pull request. A "Release" Github Action will be triggered to publish the release. Once that action is complete, the release is ready.
 
 # Manually test
 
